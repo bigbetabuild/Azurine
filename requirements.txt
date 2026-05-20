@@ -1,0 +1,5 @@
+PyQt6==6.6.1
+PyQt6-sip==13.6.0
+python-vlc==3.0.20122
+mutagen==1.46.0
+Pillow==10.1.0
